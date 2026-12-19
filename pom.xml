@@ -52,7 +52,8 @@
                 <url>//github.com/LandmarkTechnology/maven-standalone-application/issues</url>
         </issueManagement>
         -->
-        <build>
+	<build>
+	<finalName>tesla</finalName>
           <plugins>
             <plugin>
               <!-- Build an executable JAR -->
@@ -71,6 +72,6 @@
             </plugin>
           </plugins>
         </build>
-
+ 
 </project>
 
